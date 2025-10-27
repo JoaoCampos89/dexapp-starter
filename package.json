@@ -1,0 +1,54 @@
+{
+  "name": "dexapp-starter",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start -p $PORT",
+    "lint": "next lint",
+    "test": "jest",
+    "post-update": "echo \"codesandbox preview only, need an update\" && yarn upgrade --latest"
+  },
+  "pre-push": [
+    "build"
+  ],
+  "engines": {
+    "node": "22.x"
+  },
+  "browser": {
+    "child_process": false,
+    "fs": false,
+    "path": false,
+    "os": false,
+    "net": false,
+    "dgram": false,
+    "module": false
+  },
+  "dependencies": {
+    "@dexkit/dexappbuilder-render": "*",
+    "@emotion/cache": "^11.7.1",
+    "@emotion/react": "^11.10.5",
+    "@emotion/server": "^11.4.0",
+    "@emotion/styled": "^11.8.1",
+    "@mui/icons-material": "7.3.2",
+    "@mui/material": "7.3.2",
+    "@mui/system": "7.3.2",
+    "moment": "^2.30.1",
+    "optics-ts": "^2.4.1",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "react-grid-layout": "^1.5.2",
+    "thirdweb": "^5.93.15",
+    "zod-formik-adapter": "^2.0.0"
+  },
+  "devDependencies": {
+    "cross-env": "^7.0.3",
+    "eslint": "^8.14.0",
+    "eslint-config-next": "^12.2.3",
+    "pre-push": "^0.1.4",
+    "ts-node": "^10.9.1",
+    "typescript": "5.4.3"
+  }
+}
